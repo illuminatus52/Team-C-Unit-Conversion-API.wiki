@@ -17,8 +17,8 @@ umrechnet.
 ## Technische Anforderungen
 Der Kunde wünscht eine (vorerst systemagnostische) REST-based API auf Basis von Java und Spring Boot. Im Weiteren soll eine Continuous Integration Pipeline erstellt werden, die im Sinne der Continuous Delivery Artefakte zur Verfügung stellen kann.
 
-## Qualitätsanforderungen
-Zum Testen der Anforderungen sollen Unit Tests entwickelt werden. Ebenso soll der gesamte DevOps-Prozess ausführlich im Projekt-Wiki dokumentiert werden.
+## Qualitätsanforderungen / Definition of Done
+Zum Testen der Anforderungen sollen Unit Tests entwickelt werden. Ebenso soll der gesamte DevOps-Prozess ausführlich im Projekt-Wiki dokumentiert und dem Kunden als Knowledge Base zur Verfügung gestellt werden.
 
 ## Schnittstellendefinition
 ### Endpoint
