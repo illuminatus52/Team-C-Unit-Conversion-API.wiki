@@ -9,4 +9,5 @@ Für den Anfang sollen z.B.
 - Gramm (g) in Kilogramm (kg)
 - Celsius (C) in Fahrenheit (F) und
 - Fahrenheit (F) in Celsius (C)
+
 umgerechnet werden.
