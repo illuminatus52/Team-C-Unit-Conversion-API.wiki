@@ -1,11 +1,11 @@
 ## Einleitung
-Auftraggeber (Stakeholder) und Nutzer ist ein kleines Labor in Wien. Der Kunde wünscht eine digitale Schnittstelle (API) zur Umrechnung von Maßeinheiten.
+Auftraggeber (Stakeholder) ist ein kleines Labor in Wien. Der Kunde wünscht eine digitale Schnittstelle (API) zur Umrechnung von Maßeinheiten.
 
 ## Zweck
-Der Kunde will seinen Forschungsprozess verbessern.
+Die Schnittstelle wird vom Kunden selbst genutzt, um den internen Forschungsprozesses zu verbessern.
 
 ## Funktionale Anforderungen
-Für Funktionstests soll ein Prototyp der Schnittstelle entwickelt werden, der
+Für Tests zur Verbesserung soll ein Prototyp der Schnittstelle entwickelt werden, der
 
 - Kilogramm (kg) in Gramm (g)
 - Gramm (g) in Kilogramm (kg)
@@ -14,9 +14,35 @@ Für Funktionstests soll ein Prototyp der Schnittstelle entwickelt werden, der
 
 umrechnet.
 
-## Technische Anforderungen bzw. Systemumfeld
-Der Kunde wünscht eine REST-based API auf Basis von Java und Spring Boot.
+## Technische Anforderungen
+Der Kunde wünscht eine (vorerst systemagnostische) REST-based API auf Basis von Java und Spring Boot. Im Weiteren soll eine Continuous Integration Pipeline erstellt werden, die im Sinne der Continuous Delivery Artefakte zur Verfügung stellen kann.
+
+## Qualitätsanforderungen
+Zum Testen der Anforderungen sollen Unit Tests entwickelt werden. Ebenso soll der gesamte DevOps-Prozess ausführlich im Projekt-Wiki dokumentiert werden.
 
 ## Schnittstellendefinition
-###Endpoint /api/convert
-Über diesen Endpoint
+### Endpoint
+
+`/api/convert`
+
+An diesen Endpoint werden die Maßeinheiten und Werte zum Umrechnen im JSON-Format via HTTP POST gesendet.
+
+### Request Beispiel
+```
+{
+  "fromValue": 1000.0, [required, float]
+  "fromType": "g", [required, string]
+  "toType": "kg" [required, string]
+}
+```
+
+### Response Beispiel
+```
+{
+  "valid": true, [boolean]
+  "result": 1.0, [float]
+  "fromValue": 1000.0, [float]
+  "fromType": "g", [string]
+  "toType": "kg" [string]
+}
+```
