@@ -2,7 +2,7 @@
 Auftraggeber (Stakeholder) ist ein kleines Labor in Wien. Der Kunde wünscht eine digitale Schnittstelle (API) zur Umrechnung von Maßeinheiten.
 
 ## Zweck
-Die Schnittstelle wird vom Kunden selbst genutzt, um den internen Forschungsprozesses zu verbessern.
+Die fertige Schnittstelle soll vom Kunden genutzt werden, um den internen Forschungsprozesses zu verbessern.
 
 ## Funktionale Anforderungen
 Für Tests zur Verbesserung soll ein Prototyp der Schnittstelle entwickelt werden, der
