@@ -21,9 +21,7 @@ Der Kunde wünscht eine (vorerst systemagnostische) REST-based API auf Basis von
 Zum Testen der Anforderungen sollen Unit Tests entwickelt werden. Ebenso soll der gesamte DevOps-Prozess ausführlich im Projekt-Wiki dokumentiert und dem Kunden als Knowledge Base zur Verfügung gestellt werden.
 
 ## Schnittstellendefinition
-### Endpoint
-
-`/api/convert`
+### Endpoint `/api/convert`
 
 An diesen Endpoint werden die Maßeinheiten und Werte zum Umrechnen im JSON-Format via HTTP POST gesendet.
 
