@@ -1,32 +1,36 @@
+# Unit Conversion API
+
 ## Einleitung
-Auftraggeber (Stakeholder) ist ein kleines Labor in Wien. Der Kunde wünscht eine digitale Schnittstelle (API) zur Umrechnung von Maßeinheiten.
+Der alleinige Auftraggeber (Stakeholder) ist ein kleines Labor in Wien. Der Kunde wünscht eine digitale Schnittstelle (API) zur Umrechnung von Maßeinheiten.
 
 ## Zweck
 Die fertige Schnittstelle soll vom Kunden genutzt werden, um den internen Forschungsprozesses zu verbessern.
 
 ## Funktionale Anforderungen
 Für Tests zur Verbesserung soll ein Prototyp der Schnittstelle entwickelt werden, der
-
-- Kilogramm (kg) in Gramm (g)
-- Gramm (g) in Kilogramm (kg)
-- Celsius (C) in Fahrenheit (F) und
-- Fahrenheit (F) in Celsius (C)
+  - Kilogramm (kg) in Gramm (g)
+  - Gramm (g) in Kilogramm (kg)
+  - Celsius (C) in Fahrenheit (F) und
+  - Fahrenheit (F) in Celsius (C)
 
 umrechnet.
 
 ## Technische Anforderungen
-Der Kunde wünscht eine (vorerst systemagnostische) REST-based API auf Basis von Java und Spring Boot. Im Weiteren soll eine Continuous Integration Pipeline erstellt werden, die im Sinne der Continuous Delivery Artefakte zur Verfügung stellen kann.
+Der Kunde wünscht eine (vorerst systemagnostische) REST-based API auf Basis von Java und Spring Boot. Im Weiteren soll eine Continuous Integration Pipeline erstellt werden, die im Sinne der Continuous Delivery Build-Artefakte zur Verfügung stellt.
 
-## Qualitätsanforderungen / Definition of Done
-Zum Testen der Anforderungen sollen Unit Tests entwickelt werden. Ebenso soll der gesamte DevOps-Prozess ausführlich im Projekt-Wiki dokumentiert und dem Kunden als Knowledge Base zur Verfügung gestellt werden.
+## Qualitätsanforderungen
+Zum schnellen und effizienten Testen der Anforderungen sollen Unit Tests entwickelt werden. Zusätzlich wird von den Entwicklern auf freiwilliger Basis eine Postman-Collection bereitgestellt.
+
+## Randbedingungen
+Zwecks Traceability soll der gesamte DevOps-Prozess ausführlich dokumentiert und dem Kunden als Knowledge Base zur Verfügung gestellt werden.
 
 ## Schnittstellendefinition
 ### Endpoint `/api/convert`
 
-An diesen Endpoint werden die Maßeinheiten und Werte zum Umrechnen im JSON-Format via HTTP POST gesendet.
+An diesen Endpoint werden via `HTTP POST`-Methode der umzurechnende Wert sowie die Maßeinheiten im JSON-Format gesendet.
 
-### Request Beispiel
-```
+#### Request-Beispiel
+```json
 {
   "fromValue": 1000.0, [required, float]
   "fromType": "g", [required, string]
@@ -34,8 +38,8 @@ An diesen Endpoint werden die Maßeinheiten und Werte zum Umrechnen im JSON-Form
 }
 ```
 
-### Response Beispiel
-```
+#### Response-Beispiel
+```json
 {
   "valid": true, [boolean]
   "result": 1.0, [float]
